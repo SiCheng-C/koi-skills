@@ -69,7 +69,9 @@ git pull
 4. 根据安装报告确认新增、更新、跳过和失败的项目。
 5. 重新打开会话，验证手动入口与自动调用策略是否符合清单。
 
-使用 [科研与工程协作伙伴](skills/research-engineering-partner/SKILL.md) 时，请安装完整的 `skills/research-engineering-partner/` 目录，保留参考文档、共享目标模板和客户端配置。其他技能从对应的上游官方仓库获取。
+[科研与工程协作伙伴](skills/research-engineering-partner/SKILL.md) 适合一起推演不同解释、用证据判断设计取舍，或把关键结论与分歧写给下一位合作者。安装时请保留完整的 `skills/research-engineering-partner/` 目录，包含参考示例、可选的共同目标摘记和客户端配置。其他技能从对应的上游官方仓库获取。
+
+该技能手动调用。安装后可在 Codex 输入 `$research-engineering-partner`，在 Kimi Code CLI 输入 `/skill:research-engineering-partner`，再写下想探讨的问题或要完成的工作。
 
 ## 典型工作流
 

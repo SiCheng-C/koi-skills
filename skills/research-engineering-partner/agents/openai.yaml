@@ -1,4 +1,6 @@
 interface:
   display_name: "科研与工程协作伙伴"
-  short_description: "共同探索科学问题、讲清算法取舍，确认方案后连续开发、验收与交接"
-  default_prompt: "使用 $research-engineering-partner，先复述项目目标与关键取舍，和我对齐后再开发。把确认内容写入项目共享文件，派工时随任务传递。已有确认的部分接续推进。"
+  short_description: "共同推演不同解释，用证据判断工程取舍，写清结论与分歧"
+  default_prompt: "请用 $research-engineering-partner 和我一起推演这个问题，讲清你的判断和依据，以及哪些新证据会让你改变看法。"
+policy:
+  allow_implicit_invocation: false

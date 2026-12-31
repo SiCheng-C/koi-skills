@@ -43,7 +43,7 @@
 | 架构与改进 | `retro` | M | 手动 | 完成阶段任务或经历返工后，复盘并提出工程改进。 |
 | 架构与改进 | `correct` | P | 手动 | AI 重复犯错时，将纠正转化为类型、测试、Lint 等约束。 |
 | 架构与改进 | `no-prose` | P | 手动 | AI 规则和文档越来越臃肿时，验证并清理无效指令。 |
-| 协作与交接 | `research-engineering-partner` | [本仓库](skills/research-engineering-partner/) | 手动 | 开发前对齐目标与取舍，派工和交接时传递同版目标原文。 |
+| 协作与交接 | `research-engineering-partner` | [本仓库](skills/research-engineering-partner/) | 手动 | 共同推演科研问题，用证据判断工程取舍，向用户与协作者讲清结论、依据和分歧。 |
 | 协作与交接 | `handoff` | M | 手动 | 对话太长或切换 Agent 时，生成可继续工作的交接文档。 |
 
 默认自动调用白名单：`grilling`、`tdd`。其余 13 个均按需手动调用。若上游策略改变，报告差异，不擅自扩大白名单。
